@@ -1,0 +1,20 @@
+apps:
+  - name: "Number Game"    #Deployed on FastAPI cloud
+    url: "https://a4-digits-number-guessing-game-a59dafa1.fastapicloud.dev/health"
+    interval: 15
+    enabled: true
+
+  - name: "Image to PDF"   # Deployed on render
+    url: "https://image-to-pdf-converter-telegram-bott.onrender.com/health"
+    interval: 12
+    enabled: true
+    
+  # - name: "Transaction Checker"
+  #   url: "https://your-app-url.com/health"
+  #   interval: 10
+  #   enabled: true
+
+  # - name: "Quiz Bank"
+  #   url: "https://your-app-url.com/health"
+  #   interval: 10
+  #   enabled: true
