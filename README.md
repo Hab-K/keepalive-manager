@@ -46,7 +46,7 @@ keepalive-manager/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/keepalive-manager.git
+git clone https://github.com/Hab-K/keepalive-manager.git
 cd keepalive-manager
 ```
 
